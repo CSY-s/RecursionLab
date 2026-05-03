@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜课中学习</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-allow-role="student">
+      <div class="story-backdrop" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="journey-shell">
+        <header class="teacher-header">
+          <div class="brand">
+            <span class="brand-mark">中</span>
+            <div>
+              <h1>课中学习学生端</h1>
+              <p>观看微课视频，完成递归可视化课堂互动。</p>
+            </div>
+          </div>
+          <nav class="tabs global-tabs">
+            <a class="tab-button" href="./index.html">首页</a>
+            <a class="tab-button" href="./process-student.html">学生全过程</a>
+            <a class="tab-button" href="./student.html">课前学生</a>
+            <a class="tab-button active" href="./class-student.html">课中学生</a>
+            <a class="tab-button" href="./review-student.html">课后学生</a>
+          </nav>
+        </header>
+
+        <section class="class-page-grid">
+          <article class="video-panel">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">Micro Video</span>
+                <h2>《递归之境》微课视频</h2>
+              </div>
+              <p>先完整观看，再根据右侧任务完成课堂检查点。</p>
+            </div>
+            <video class="lesson-video" controls preload="metadata" src="./assets/recursion-micro-course.mp4">
+              当前浏览器不支持视频播放。
+            </video>
+            <div class="video-progress-card">
+              <div>
+                <span>观看进度</span>
+                <strong id="watchProgress">0%</strong>
+              </div>
+              <div class="progress-track">
+                <span id="watchProgressBar"></span>
+              </div>
+            </div>
+          </article>
+
+          <aside class="class-task-panel">
+            <article class="guide-card">
+              <div class="guide-avatar">AI</div>
+              <div>
+                <strong>镜灵课堂任务</strong>
+                <p>看视频时重点捕捉“递”“归”和边界条件的出现位置。</p>
+              </div>
+            </article>
+
+            <div class="class-checklist">
+              <label><input type="checkbox" /> 我能解释镜子嵌套和递归结构的关系</label>
+              <label><input type="checkbox" /> 我能说出阶乘递归的边界条件</label>
+              <label><input type="checkbox" /> 我能画出 factorial(4) 的调用栈</label>
+              <label><input type="checkbox" /> 我能说明汉诺塔的 n-1 子问题</label>
+            </div>
+            <p class="saved-hint" id="savedHint">学习清单会自动保存。</p>
+
+            <a class="primary-button" href="./review-student.html">进入课后巩固</a>
+          </aside>
+        </section>
+
+        <section class="classroom-section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Interaction</span>
+              <h2>课中即时理解</h2>
+            </div>
+            <p>视频学习后，用一个小交互复盘阶乘递归的压栈与出栈。</p>
+          </div>
+
+          <div class="knowledge-sync">
+            <article>
+              <span>视频 00:00-01:00</span>
+              <h3>德罗斯特效应</h3>
+              <p>镜子嵌套帮助你把“同类问题重复出现”具象化。</p>
+            </article>
+            <article>
+              <span>视频 01:00-03:00</span>
+              <h3>递归三要素</h3>
+              <p>自调用、规模缩小、边界条件共同保证递归能正确终止。</p>
+            </article>
+            <article>
+              <span>视频 03:00-05:00</span>
+              <h3>阶乘调用栈</h3>
+              <p>重点观察参数如何压栈，以及结果如何逐层返回。</p>
+            </article>
+            <article>
+              <span>视频 05:00-结束</span>
+              <h3>汉诺塔拆解</h3>
+              <p>把复杂任务拆为两个 n-1 子问题，是树形递归的关键。</p>
+            </article>
+          </div>
+
+          <div class="stage-panel active">
+            <div class="control-row">
+              <label>
+                <span>n 的值</span>
+                <input id="factorialInput" type="number" min="1" max="6" value="4" />
+              </label>
+              <button class="primary-button" id="factorialBtn">生成调用栈</button>
+            </div>
+            <div class="stack-board" id="stackBoard"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./auth.js"></script>
+    <script src="./class-student.js"></script>
+    <script src="./ai-widget.js"></script>
+  </body>
+</html>

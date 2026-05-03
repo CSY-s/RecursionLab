@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜课后复习学生端</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-allow-role="student">
+      <div class="story-backdrop" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <section class="workspace student-layout">
+        <aside class="lesson-panel">
+          <div class="brand">
+            <span class="brand-mark">复</span>
+            <div>
+              <h1>课后复习学生端</h1>
+              <p>把递归知识从理解推进到应用。</p>
+            </div>
+          </div>
+
+          <div class="lesson-card">
+            <div class="lesson-meta">
+              <span>递归之镜</span>
+              <span>课后巩固</span>
+            </div>
+            <h2>归来之路</h2>
+            <p>
+              完成代码判断、执行追踪与反思题，AI 会生成个性化巩固建议，并同步给老师形成课后画像。
+            </p>
+            <div class="mirror-visual" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="guide-card">
+            <div class="guide-avatar" aria-hidden="true">AI</div>
+            <div>
+              <strong>镜灵复盘</strong>
+              <p>复习不是重复答案，而是确认自己能解释每一次调用和返回。</p>
+            </div>
+          </div>
+
+          <div class="progress-block">
+            <div>
+              <strong id="progressText">0/5</strong>
+              <span>已完成</span>
+            </div>
+            <div class="progress-track">
+              <span id="progressBar"></span>
+            </div>
+          </div>
+        </aside>
+
+        <section class="main-panel">
+          <header class="topbar">
+            <nav class="tabs global-tabs" aria-label="页面导航">
+              <a class="tab-button" href="./index.html">首页</a>
+              <a class="tab-button" href="./process-student.html">学生全过程</a>
+              <a class="tab-button" href="./student.html">课前学生</a>
+              <a class="tab-button" href="./class-student.html">课中学生</a>
+              <a class="tab-button active" href="./review-student.html">课后学生</a>
+            </nav>
+            <button class="ghost-button" id="resetBtn">重新开始</button>
+          </header>
+
+          <section class="view active">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">Review Quest</span>
+                <h2>完成课后复习检测</h2>
+              </div>
+              <p>提交后，AI 将从代码实现、调用栈追踪和迁移应用三个维度给出巩固反馈。</p>
+            </div>
+
+            <div class="quest-strip" aria-label="复习路径">
+              <span>代码模板</span>
+              <span>调用次数</span>
+              <span>栈追踪</span>
+              <span>迁移应用</span>
+              <span>学习反思</span>
+            </div>
+
+            <form id="reviewForm" class="question-list">
+              <article class="question-item active">
+                <div class="question-title">
+                  <span>01</span>
+                  <h3>递归求和 sum(n)=1+2+...+n 的边界条件更合适的是？</h3>
+                </div>
+                <label><input type="radio" name="r1" value="A" /> if (n == 1) return 1;</label>
+                <label><input type="radio" name="r1" value="B" /> if (n > 1) return 1;</label>
+                <label><input type="radio" name="r1" value="C" /> return sum(n);</label>
+                <label><input type="radio" name="r1" value="D" /> while(true) return n;</label>
+              </article>
+
+              <article class="question-item">
+                <div class="question-title">
+                  <span>02</span>
+                  <h3>十进制转二进制的递归实现中，通常先递归处理什么？</h3>
+                </div>
+                <label><input type="radio" name="r2" value="A" /> n / 2 的子问题</label>
+                <label><input type="radio" name="r2" value="B" /> n * 2 的子问题</label>
+                <label><input type="radio" name="r2" value="C" /> n + 1 的子问题</label>
+                <label><input type="radio" name="r2" value="D" /> 不需要子问题</label>
+              </article>
+
+              <article class="question-item">
+                <div class="question-title">
+                  <span>03</span>
+                  <h3>factorial(3) 的返回过程顺序更接近哪一项？</h3>
+                </div>
+                <label><input type="radio" name="r3" value="A" /> 1 -> 2 -> 6</label>
+                <label><input type="radio" name="r3" value="B" /> 6 -> 2 -> 1</label>
+                <label><input type="radio" name="r3" value="C" /> 3 -> 3 -> 3</label>
+                <label><input type="radio" name="r3" value="D" /> 不会返回</label>
+              </article>
+
+              <article class="question-item">
+                <div class="question-title">
+                  <span>04</span>
+                  <h3>如果递归程序出现栈溢出，最应该优先检查什么？</h3>
+                </div>
+                <label><input type="radio" name="r4" value="A" /> 是否缺少或无法触达边界条件</label>
+                <label><input type="radio" name="r4" value="B" /> 变量名是否足够长</label>
+                <label><input type="radio" name="r4" value="C" /> 注释是否太少</label>
+                <label><input type="radio" name="r4" value="D" /> 是否用了中文输出</label>
+              </article>
+
+              <article class="question-item">
+                <div class="question-title">
+                  <span>05</span>
+                  <h3>写下你课后仍然不确定的一个递归问题，或描述你已掌握的一种调试方法。</h3>
+                </div>
+                <textarea
+                  name="r5"
+                  rows="4"
+                  placeholder="例如：我会用调用栈表格记录每层 n 的值和返回值，但汉诺塔的子问题拆解还不熟。"
+                ></textarea>
+              </article>
+
+              <div class="action-row">
+                <button type="button" class="ghost-button" id="prevQuestionBtn">上一题</button>
+                <button type="button" class="ghost-button" id="nextQuestionBtn">下一题</button>
+                <button type="submit" class="primary-button" id="submitBtn">提交课后复习</button>
+                <span id="formHint"></span>
+              </div>
+            </form>
+
+            <section class="student-result" id="resultPanel" hidden>
+              <div class="feedback-grid">
+                <article class="score-panel">
+                  <span>复习巩固度</span>
+                  <strong id="scoreText">--</strong>
+                  <div class="ring" id="scoreRing"></div>
+                </article>
+
+                <article class="ai-feedback">
+                  <h3>AI 复习建议</h3>
+                  <div id="studentFeedback"></div>
+                </article>
+              </div>
+            </section>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="./auth.js"></script>
+    <script src="./review-student.js"></script>
+    <script src="./ai-widget.js"></script>
+  </body>
+</html>

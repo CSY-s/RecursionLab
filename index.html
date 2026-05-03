@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="portal-shell" data-allow-role="student,teacher">
+      <header class="login-status">
+        <span id="loginRole">未登录</span>
+        <button class="ghost-button" id="logoutBtn">退出登录</button>
+      </header>
+      <section class="portal-hero">
+        <div class="story-backdrop" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="portal-copy">
+          <span class="eyebrow">Mirror Quest</span>
+          <h1>递归之镜</h1>
+          <p>
+            以镜子嵌套为隐喻，将课前、课中、课后连成一条递归学习全过程。
+          </p>
+          <div class="portal-modules">
+            <article class="portal-card featured" data-role-card="student">
+              <span>Learning Journey</span>
+              <h2>进入全过程学习</h2>
+              <p>跟随镜灵完成递归学习：感知问题、理解过程、完成巩固。</p>
+              <div>
+                <a class="primary-button" href="./process-student.html">进入学生端</a>
+              </div>
+            </article>
+            <article class="portal-card featured" data-role-card="teacher">
+              <span>Teaching Journey</span>
+              <h2>进入全过程教学</h2>
+              <p>统筹学情诊断、课中突破、课后巩固，完成闭环教学。</p>
+              <div>
+                <a class="primary-button" href="./process-teacher.html">进入教师端</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="portal-stage" aria-hidden="true">
+          <div class="mirror-visual large">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="guide-card floating">
+            <div class="guide-avatar">AI</div>
+            <div>
+              <strong>镜灵提示</strong>
+              <p>先找到边界，再放心深入。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./auth.js"></script>
+    <script src="./portal.js"></script>
+    <script src="./ai-widget.js"></script>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜登录</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="login-shell">
+      <div class="story-backdrop" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="login-panel">
+        <div class="login-copy">
+          <span class="eyebrow">Mirror Quest</span>
+          <h1>递归之镜</h1>
+          <p>登录后进入人机协同的递归学习系统，按身份查看学生学习路径或教师学情看板。</p>
+
+          <div class="mirror-visual large" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <form class="login-card" id="loginForm">
+          <div>
+            <span class="eyebrow">Login</span>
+            <h2>用户登录</h2>
+          </div>
+
+          <div class="role-switch" role="radiogroup" aria-label="选择身份">
+            <label>
+              <input type="radio" name="role" value="student" checked />
+              <span>学生</span>
+            </label>
+            <label>
+              <input type="radio" name="role" value="teacher" />
+              <span>教师</span>
+            </label>
+          </div>
+
+          <label class="login-field">
+            <span>账号</span>
+            <input id="username" type="text" placeholder="学生：student / 教师：teacher" autocomplete="username" />
+          </label>
+
+          <label class="login-field">
+            <span>密码</span>
+            <input id="password" type="password" placeholder="演示密码：123456" autocomplete="current-password" />
+          </label>
+
+          <button class="primary-button" type="submit">进入系统</button>
+          <p class="login-hint" id="loginHint">
+            演示账号：student / 123456，teacher / 123456。
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./login.js"></script>
+  </body>
+</html>

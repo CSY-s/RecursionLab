@@ -1,0 +1,156 @@
+[
+  {
+    "id": "molfin23",
+    "name": "小林",
+    "className": "计科 2301",
+    "answers": {
+      "q1": "B",
+      "q2": "B",
+      "q3": "B",
+      "q4": "B",
+      "q5": "23"
+    },
+    "studentFeedback": "<div class=\"preview-feedback\">\n  <h3>📊 预习掌握度</h3>\n  <div class=\"mastery-bar\">\n    <div class=\"mastery-level\" style=\"width: 36%; background: #f0ad4e;\">36%</div>\n  </div>\n  <p class=\"level-tag\">当前水平：<strong>需要强化</strong>（得分 18/50）</p>\n\n  <h3>🔍 薄弱点分析</h3>\n  <ul class=\"weak-points\">\n    <li><span class=\"concept\">递归三要素识别</span>：对“自调用”“规模缩小”“边界条件”三者关系理解不足</li>\n    <li><span class=\"concept\">边界条件与逐层返回</span>：混淆了“递”与“归”的触发时机</li>\n    <li><span class=\"concept\">镜子嵌套隐喻理解</span>：未掌握递归调用栈的“镜像”对应关系</li>\n    <li><span class=\"concept\">边界条件表达</span>：无法正确写出递归终止的代码条件</li>\n  </ul>\n\n  <h3>📝 下一步预习建议</h3>\n  <ol class=\"advice\">\n    <li><strong>重看“递归三要素”视频</strong>（第2节）：重点理解“自调用”如何逐步缩小问题规模，并对比阶乘与汉诺塔案例。</li>\n    <li><strong>练习边界条件书写</strong>：尝试为“计算1到n的和”写出递归函数，明确终止条件（n=1时返回1）。</li>\n    <li><strong>模拟调用栈过程</strong>：用纸笔画出 <code>factorial(4)</code> 的“递”与“归”步骤，标注每次返回的值。</li>\n    <li><strong>完成课后小测第3题</strong>：该题专门训练“镜子嵌套”隐喻与栈帧对应关系。</li>\n  </ol>\n</div>",
+    "createdAt": "2026-04-30T11:57:19.803Z",
+    "score": 18,
+    "level": "需要强化",
+    "wrongConcepts": [
+      "递归三要素识别",
+      "边界条件与逐层返回",
+      "镜子嵌套隐喻理解",
+      "边界条件表达"
+    ]
+  },
+  {
+    "id": "mol9iiiz",
+    "name": "小林",
+    "className": "计科 2301",
+    "answers": {
+      "q1": "B",
+      "q2": "B",
+      "q3": "B",
+      "q4": "D",
+      "q5": "23"
+    },
+    "studentFeedback": "<div class=\"preview-feedback\">\n  <h3>📊 预习掌握度</h3>\n  <div class=\"mastery-bar\">\n    <div class=\"bar-fill\" style=\"width: 45%;\">18/40</div>\n  </div>\n  <p class=\"level\">当前等级：<span class=\"highlight\">需要强化</span></p>\n\n  <h3>🎯 薄弱点分析</h3>\n  <ul class=\"weak-points\">\n    <li><strong>递归三要素识别</strong>：对递归的“边界条件”、“递推关系”和“终止条件”区分不清。</li>\n    <li><strong>边界条件与逐层返回</strong>：不理解递归函数如何从最深层逐层返回结果，容易混淆“递”与“归”的过程。</li>\n    <li><strong>镜子嵌套隐喻理解</strong>：对递归的“自调用”和“规模缩小”缺乏直观想象，建议结合汉诺塔或阶乘案例理解。</li>\n    <li><strong>边界条件表达</strong>：在编写递归代码时，未能正确设置终止条件，导致无限递归或调用栈溢出。</li>\n  </ul>\n\n  <h3>📚 下一步预习建议</h3>\n  <ol class=\"advice\">\n    <li>复习<strong>递归三要素</strong>：明确每个递归函数必须包含 <em>边界条件</em>、<em>递推公式</em> 和 <em>规模缩小</em>。</li>\n    <li>动手画<strong>调用栈图</strong>：以阶乘为例，画出每次调用的栈帧变化，理解“递”与“归”的方向。</li>\n    <li>完成<strong>汉诺塔</strong>的递归模拟：用纸笔或代码跟踪移动步骤，体会“镜子嵌套”的自我复制过程。</li>\n    <li>练习<strong>边界条件表达</strong>：尝试为简单问题（如数组求和、字符串反转）编写递归函数，并检查终止条件是否正确。</li>\n  </ol>\n</div>",
+    "createdAt": "2026-04-30T09:09:16.235Z",
+    "score": 18,
+    "level": "需要强化",
+    "wrongConcepts": [
+      "递归三要素识别",
+      "边界条件与逐层返回",
+      "镜子嵌套隐喻理解",
+      "边界条件表达"
+    ]
+  },
+  {
+    "id": "mol8m76z",
+    "name": "小林",
+    "className": "计科 2301",
+    "answers": {
+      "q1": "B",
+      "q2": "B",
+      "q3": "B",
+      "q4": "B",
+      "q5": "23"
+    },
+    "studentFeedback": "<div class=\"feedback-container\">\n  <h3>📊 预习掌握度评估</h3>\n  <div class=\"mastery-bar\">\n    <div class=\"bar-fill\" style=\"width: 36%;\">18/50</div>\n  </div>\n  <p class=\"level-label\">当前水平：<span class=\"level-need\">需要强化</span></p>\n  \n  <h4>🔍 薄弱点分析</h4>\n  <ul class=\"weak-points\">\n    <li><strong>递归三要素识别</strong> — 对“自调用、规模缩小、边界条件”的区分不够清晰</li>\n    <li><strong>边界条件与逐层返回</strong> — 不理解边界条件如何终止递归并触发“归”的过程</li>\n    <li><strong>镜子嵌套隐喻理解</strong> — 对“递”与“归”的镜像对应关系存在困惑</li>\n    <li><strong>边界条件表达</strong> — 未能正确写出终止条件（如阶乘中 n=0 或 n=1）</li>\n  </ul>\n  \n  <h4>📝 下一步预习建议</h4>\n  <ol class=\"suggestions\">\n    <li>重新观看“递归三要素”讲解视频，重点标记<em>自调用</em>和<em>规模缩小</em>的代码位置</li>\n    <li>用纸笔模拟<strong>阶乘(3)</strong>的调用栈过程，写出每一步的“递”与“归”</li>\n    <li>完成“边界条件填空”练习，尝试为<strong>汉诺塔</strong>写出正确的终止条件</li>\n    <li>对照“镜子嵌套”动画，用自己的话解释为什么递归需要“镜子里的镜子”</li>\n  </ol>\n</div>\n\n<style>\n  .feedback-container { font-family: 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 20px auto; padding: 20px; background: #f8f9fc; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }\n  .mastery-bar { background: #e9ecef; border-radius: 20px; height: 24px; margin: 10px 0; overflow: hidden; }\n  .bar-fill { background: linear-gradient(90deg, #ff6b6b, #f06595); height: 100%; border-radius: 20px; color: white; text-align: center; line-height: 24px; font-size: 13px; font-weight: bold; }\n  .level-label { font-size: 15px; margin: 8px 0; }\n  .level-need { color: #e64980; font-weight: 700; }\n  h3, h4 { color: #2d3436; margin: 16px 0 8px; }\n  .weak-points, .suggestions { padding-left: 20px; }\n  .weak-points li { margin: 8px 0; color: #495057; }\n  .suggestions li { margin: 10px 0; color: #2d3436; }\n  em { background: #ffeaa7; padding: 0 4px; border-radius: 4px; font-style: normal; }\n  strong { color: #d63031; }\n</style>",
+    "createdAt": "2026-04-30T08:44:08.555Z",
+    "score": 18,
+    "level": "需要强化",
+    "wrongConcepts": [
+      "递归三要素识别",
+      "边界条件与逐层返回",
+      "镜子嵌套隐喻理解",
+      "边界条件表达"
+    ]
+  },
+  {
+    "id": "mol8jesp",
+    "name": "小林",
+    "className": "计科 2301",
+    "answers": {
+      "q1": "A",
+      "q2": "B",
+      "q3": "B",
+      "q4": "D",
+      "q5": "23"
+    },
+    "studentFeedback": "<div style=\"font-family: 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; background: #f8faff; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.06);\">\n  <div style=\"display: flex; align-items: center; gap: 16px; margin-bottom: 20px;\">\n    <div style=\"background: #e0e7ff; border-radius: 50%; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; font-size: 28px;\">🔍</div>\n    <div>\n      <h2 style=\"margin: 0; font-size: 22px; color: #1e293b;\">预习诊断报告</h2>\n      <p style=\"margin: 4px 0 0; color: #475569; font-size: 14px;\">《递归之镜》· 课前自测</p>\n    </div>\n  </div>\n\n  <div style=\"background: white; border-radius: 12px; padding: 20px; margin-bottom: 16px; border-left: 5px solid #f59e0b;\">\n    <div style=\"display: flex; justify-content: space-between; align-items: center;\">\n      <span style=\"font-weight: 600; color: #334155;\">掌握度</span>\n      <span style=\"background: #fef3c7; color: #92400e; padding: 4px 14px; border-radius: 20px; font-size: 14px; font-weight: 500;\">需要强化</span>\n    </div>\n    <div style=\"margin-top: 12px; background: #e2e8f0; height: 8px; border-radius: 4px;\">\n      <div style=\"width: 36%; height: 100%; background: #f59e0b; border-radius: 4px;\"></div>\n    </div>\n    <p style=\"margin: 8px 0 0; color: #64748b; font-size: 13px;\">得分 18/50 · 建议重点复习薄弱环节</p>\n  </div>\n\n  <div style=\"background: white; border-radius: 12px; padding: 20px; margin-bottom: 16px;\">\n    <h3 style=\"margin: 0 0 12px; font-size: 16px; color: #1e293b;\">📌 薄弱点</h3>\n    <ul style=\"list-style: none; padding: 0; margin: 0;\">\n      <li style=\"padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; gap: 8px; align-items: center;\">\n        <span style=\"color: #ef4444;\">●</span> 递归三要素识别（终止条件、递推关系、子问题划分）\n      </li>\n      <li style=\"padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; gap: 8px; align-items: center;\">\n        <span style=\"color: #ef4444;\">●</span> 边界条件与逐层返回（调用栈的“递”与“归”）\n      </li>\n      <li style=\"padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; gap: 8px; align-items: center;\">\n        <span style=\"color: #ef4444;\">●</span> 镜子嵌套隐喻理解（递归的自我引用）\n      </li>\n      <li style=\"padding: 8px 0; display: flex; gap: 8px; align-items: center;\">\n        <span style=\"color: #ef4444;\">●</span> 边界条件表达（如阶乘 n=0 或汉诺塔 n=1）\n      </li>\n    </ul>\n  </div>\n\n  <div style=\"background: white; border-radius: 12px; padding: 20px;\">\n    <h3 style=\"margin: 0 0 12px; font-size: 16px; color: #1e293b;\">📖 下一步预习建议</h3>\n    <div style=\"display: flex; flex-direction: column; gap: 10px;\">\n      <div style=\"background: #f0f9ff; padding: 12px 16px; border-radius: 8px; border-left: 3px solid #3b82f6;\">\n        <strong style=\"color: #1e40af;\">1. 三要素拆解练习</strong><br>\n        <span style=\"color: #334155; font-size: 14px;\">用阶乘 <code>fact(n)</code> 手写：终止条件（n=0 返回1）、递推关系（n * fact(n-1)）、规模缩小（n→n-1）。</span>\n      </div>\n      <div style=\"background: #f0f9ff; padding: 12px 16px; border-radius: 8px; border-left: 3px solid #3b82f6;\">\n        <strong style=\"color: #1e40af;\">2. 调用栈可视化</strong><br>\n        <span style=\"color: #334155; font-size: 14px;\">画汉诺塔 n=2 的调用栈图，标注“递”（压栈）与“归”（弹栈）过程，理解边界条件如何终止。</span>\n      </div>\n      <div style=\"background: #f0f9ff; padding: 12px 16px; border-radius: 8px; border-left: 3px solid #3b82f6;\">\n        <strong style=\"color: #1e40af;\">3. 镜子隐喻再思考</strong><br>\n        <span style=\"color: #334155; font-size: 14px;\">想象两面镜子对放，每一层反射都是“更小的自己”——对应递归函数调用自身，直到最小镜面（边界）。</span>\n      </div>\n    </div>\n    <p style=\"margin-top: 16px; padding: 10px 14px; background: #fefce8; border-radius: 8px; color: #854d0e; font-size: 13px;\">\n      💡 提示：下次课将重点讲解汉诺塔与调用栈，请带着上述问题听课。\n    </p>\n  </div>\n</div>",
+    "createdAt": "2026-04-30T08:41:58.441Z",
+    "score": 18,
+    "level": "需要强化",
+    "wrongConcepts": [
+      "递归三要素识别",
+      "边界条件与逐层返回",
+      "镜子嵌套隐喻理解",
+      "边界条件表达"
+    ]
+  },
+  {
+    "id": "mol6hgad",
+    "name": "1",
+    "className": "1",
+    "answers": {
+      "q1": "A",
+      "q2": "A",
+      "q3": "B",
+      "q4": "B",
+      "q5": "因为所以"
+    },
+    "studentFeedback": "\n    <div class=\"feedback-content\">\n      <p><strong>需要强化</strong>：你本次递归预习掌握度为 18%。</p>\n      <ul>\n        <li>已掌握方向：能初步进入递归问题的拆解视角。</li>\n        <li>需要加强：递归三要素识别、边界条件与逐层返回、镜子嵌套隐喻理解、边界条件表达。</li>\n        <li>下一步任务：先回到递归三要素：自调用、规模缩小、边界条件，再用镜子嵌套图理解为什么必须停止。</li>\n      </ul>\n    </div>\n  ",
+    "createdAt": "2026-04-30T07:44:27.829Z",
+    "score": 18,
+    "level": "需要强化",
+    "wrongConcepts": [
+      "递归三要素识别",
+      "边界条件与逐层返回",
+      "镜子嵌套隐喻理解",
+      "边界条件表达"
+    ]
+  },
+  {
+    "id": "mol53lql",
+    "name": "1",
+    "className": "1",
+    "answers": {
+      "q1": "A",
+      "q2": "C",
+      "q3": "D",
+      "q4": "C",
+      "q5": "1"
+    },
+    "studentFeedback": "\n    <div class=\"feedback-content\">\n      <p><strong>需要强化</strong>：你本次递归预习掌握度为 18%。</p>\n      <ul>\n        <li>已掌握方向：能初步进入递归问题的拆解视角。</li>\n        <li>需要加强：递归三要素识别、汉诺塔递归拆解、镜子嵌套隐喻理解、边界条件表达。</li>\n        <li>下一步任务：先回到递归三要素：自调用、规模缩小、边界条件，再用镜子嵌套图理解为什么必须停止。</li>\n      </ul>\n    </div>\n  ",
+    "createdAt": "2026-04-30T07:05:42.093Z",
+    "score": 18,
+    "level": "需要强化",
+    "wrongConcepts": [
+      "递归三要素识别",
+      "汉诺塔递归拆解",
+      "镜子嵌套隐喻理解",
+      "边界条件表达"
+    ]
+  },
+  {
+    "id": "mol47lop",
+    "name": "123",
+    "className": "123",
+    "answers": {
+      "q1": "A",
+      "q2": "B",
+      "q3": "B",
+      "q4": "B",
+      "q5": "因为爱情"
+    },
+    "studentFeedback": "\n    <div class=\"feedback-content\">\n      <p><strong>需要强化</strong>：你本次递归预习掌握度为 18%。</p>\n      <ul>\n        <li>已掌握方向：能初步进入递归问题的拆解视角。</li>\n        <li>需要加强：递归三要素识别、边界条件与逐层返回、镜子嵌套隐喻理解、边界条件表达。</li>\n        <li>下一步任务：先回到递归三要素：自调用、规模缩小、边界条件，再用镜子嵌套图理解为什么必须停止。</li>\n      </ul>\n    </div>\n  ",
+    "createdAt": "2026-04-30T06:40:49.033Z",
+    "score": 18,
+    "level": "需要强化",
+    "wrongConcepts": [
+      "递归三要素识别",
+      "边界条件与逐层返回",
+      "镜子嵌套隐喻理解",
+      "边界条件表达"
+    ]
+  }
+]

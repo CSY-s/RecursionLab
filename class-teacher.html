@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜课中授课</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-allow-role="teacher">
+      <div class="story-backdrop" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="journey-shell">
+        <header class="teacher-header">
+          <div class="brand">
+            <span class="brand-mark">课</span>
+            <div>
+              <h1>课中授课教师端</h1>
+              <p>播放微课视频，配合课堂脚本完成重难点突破。</p>
+            </div>
+          </div>
+          <nav class="tabs global-tabs">
+            <a class="tab-button" href="./index.html">首页</a>
+            <a class="tab-button" href="./process-teacher.html">教师全过程</a>
+            <a class="tab-button" href="./teacher.html">课前教师</a>
+            <a class="tab-button active" href="./class-teacher.html">课中教师</a>
+            <a class="tab-button" href="./review-teacher.html">课后教师</a>
+          </nav>
+        </header>
+
+        <section class="class-page-grid">
+          <article class="video-panel">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">Teaching Video</span>
+                <h2>《递归之境》课堂播放</h2>
+              </div>
+              <p>可作为课中导入与重难点演示素材。</p>
+            </div>
+            <video class="lesson-video" controls preload="metadata" src="./assets/recursion-micro-course.mp4">
+              当前浏览器不支持视频播放。
+            </video>
+          </article>
+
+          <aside class="class-task-panel">
+            <article class="metric-card">
+              <span>课堂主线</span>
+              <strong>可视化突破</strong>
+            </article>
+            <div class="class-checklist teacher">
+              <label><input type="checkbox" /> 导入：镜子嵌套建立递归直觉</label>
+              <label><input type="checkbox" /> 精讲：阶乘代码与调用栈同步</label>
+              <label><input type="checkbox" /> 突破：汉诺塔 n-1 子问题拆解</label>
+              <label><input type="checkbox" /> 升华：化繁为简、找准边界</label>
+            </div>
+            <a class="primary-button" href="./review-teacher.html">查看课后巩固</a>
+          </aside>
+        </section>
+
+        <section class="teacher-report">
+          <h2>授课提示</h2>
+          <div class="knowledge-sync teacher-sync">
+            <article>
+              <span>导入段</span>
+              <h3>视觉隐喻</h3>
+              <p>用镜子嵌套让学生先“看见”递归结构，再进入代码。</p>
+            </article>
+            <article>
+              <span>精讲段</span>
+              <h3>代码同步</h3>
+              <p>播放到阶乘时同步板书参数变化、边界触发和返回链条。</p>
+            </article>
+            <article>
+              <span>突破段</span>
+              <h3>汉诺塔拆解</h3>
+              <p>暂停提问：为什么先移动 n-1，而不是直接移动最大盘？</p>
+            </article>
+          </div>
+          <div class="teaching-script">
+            <section>
+              <h3>暂停点 1：镜子嵌套</h3>
+              <p>追问学生：如果没有停止条件，镜像会带来怎样的认知困难？</p>
+            </section>
+            <section>
+              <h3>暂停点 2：阶乘返回</h3>
+              <p>让学生口头说出 factorial(1) 到 factorial(4) 的返回链条。</p>
+            </section>
+            <section>
+              <h3>暂停点 3：汉诺塔拆解</h3>
+              <p>强调“移动 n 个盘子”不是一步完成，而是先解决 n-1 的同类问题。</p>
+            </section>
+            <section>
+              <h3>课堂收束</h3>
+              <p>把递归三要素落回代码模板：边界、缩小规模、自调用。</p>
+            </section>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./auth.js"></script>
+    <script src="./ai-widget.js"></script>
+  </body>
+</html>

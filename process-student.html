@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜全过程学生端</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-allow-role="student">
+      <div class="story-backdrop" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="journey-shell">
+        <header class="teacher-header">
+          <div class="brand">
+            <span class="brand-mark">学</span>
+            <div>
+              <h1>全过程学生端</h1>
+              <p>沿着课前、课中、课后的路径，完成递归学习闭环。</p>
+            </div>
+          </div>
+          <nav class="tabs global-tabs">
+            <a class="tab-button" href="./index.html">首页</a>
+            <a class="tab-button active" href="./process-student.html">学生全过程</a>
+            <a class="tab-button" href="./student.html">课前学生</a>
+            <a class="tab-button" href="./class-student.html">课中学生</a>
+            <a class="tab-button" href="./review-student.html">课后学生</a>
+          </nav>
+        </header>
+
+        <section class="journey-hero">
+          <div>
+            <span class="eyebrow">Learning Journey</span>
+            <h2>递归之境：从镜像感知到代码迁移</h2>
+            <p>
+              跟随镜灵完成三段式学习：课前建立问题意识，课中看见递归执行过程，课后通过分层练习巩固迁移。
+            </p>
+          </div>
+          <div class="guide-card">
+            <div class="guide-avatar">AI</div>
+            <div>
+              <strong>镜灵任务</strong>
+              <p id="studentStageHint">先完成课前预习，再进入课中可视化学习。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="process-grid">
+          <article class="process-card">
+            <span class="phase-number">01</span>
+            <h3>课前预习：初步感知</h3>
+            <p>完成预习检测，暴露递归三要素、边界条件与汉诺塔拆解中的薄弱点。</p>
+            <a class="ghost-button" href="./student.html">去完成预习</a>
+          </article>
+          <article class="process-card active">
+            <span class="phase-number">02</span>
+            <h3>课中互动：深度理解</h3>
+            <p>通过镜子嵌套、阶乘调用栈、汉诺塔拆解，把“递”与“归”看清楚。</p>
+            <a class="primary-button" href="./class-student.html">进入课中学习</a>
+          </article>
+          <article class="process-card">
+            <span class="phase-number">03</span>
+            <h3>课后巩固：迁移应用</h3>
+            <p>完成复习检测，生成个人报告，并获得分层练习建议。</p>
+            <a class="ghost-button" href="./review-student.html">去课后复习</a>
+          </article>
+        </section>
+
+        <section class="learning-summary">
+          <article>
+            <span>学习路径</span>
+            <strong>课前诊断 → 课中微课 → 课后巩固</strong>
+            <p>每一步都有独立任务和 AI 辅助反馈，形成完整学习闭环。</p>
+          </article>
+          <article>
+            <span>当前建议</span>
+            <strong>先完成课中视频学习</strong>
+            <p>看完微课后再进入课后复习，AI 会根据答题生成巩固建议。</p>
+          </article>
+        </section>
+
+      </section>
+    </main>
+
+    <script src="./auth.js"></script>
+    <script src="./process-student.js"></script>
+    <script src="./ai-widget.js"></script>
+  </body>
+</html>

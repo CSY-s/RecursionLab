@@ -1,0 +1,92 @@
+[
+  {
+    "id": "mol9x6cf",
+    "name": "小林",
+    "className": "计科 2301",
+    "answers": {
+      "r1": "B",
+      "r2": "B",
+      "r3": "B",
+      "r4": "B",
+      "r5": "111"
+    },
+    "studentFeedback": "<div style=\"font-family: system-ui, -apple-system, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background: #f8f9fa; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);\">\n  <div style=\"text-align: center; margin-bottom: 24px;\">\n    <div style=\"font-size: 48px; margin-bottom: 8px;\">🔴</div>\n    <h2 style=\"margin: 0; color: #dc3545; font-size: 24px;\">需要补救</h2>\n    <p style=\"color: #6c757d; margin: 4px 0 0;\">巩固度：0%</p>\n  </div>\n\n  <div style=\"background: white; border-radius: 8px; padding: 16px; margin-bottom: 16px;\">\n    <h3 style=\"margin: 0 0 12px; color: #343a40; font-size: 18px;\">📌 待巩固点</h3>\n    <ul style=\"list-style: none; padding: 0; margin: 0;\">\n      <li style=\"padding: 8px 12px; background: #fff3cd; border-radius: 6px; margin-bottom: 8px; color: #856404;\">\n        <strong>边界条件</strong> — 递归终止条件判断不准确\n      </li>\n      <li style=\"padding: 8px 12px; background: #fff3cd; border-radius: 6px; margin-bottom: 8px; color: #856404;\">\n        <strong>问题规模缩小与迁移应用</strong> — 未掌握如何将大问题拆解为子问题\n      </li>\n      <li style=\"padding: 8px 12px; background: #fff3cd; border-radius: 6px; margin-bottom: 8px; color: #856404;\">\n        <strong>调用栈返回顺序</strong> — 不理解递归函数逐层返回的机制\n      </li>\n      <li style=\"padding: 8px 12px; background: #fff3cd; border-radius: 6px; margin-bottom: 8px; color: #856404;\">\n        <strong>栈溢出调试</strong> — 缺乏识别和修复栈溢出问题的能力\n      </li>\n      <li style=\"padding: 8px 12px; background: #fff3cd; border-radius: 6px; margin-bottom: 8px; color: #856404;\">\n        <strong>课后反思与调试表达</strong> — 未能清晰描述递归执行过程\n      </li>\n    </ul>\n  </div>\n\n  <div style=\"background: white; border-radius: 8px; padding: 16px;\">\n    <h3 style=\"margin: 0 0 12px; color: #343a40; font-size: 18px;\">🎯 下一步复习任务</h3>\n    <ol style=\"padding-left: 20px; margin: 0; color: #495057; line-height: 1.8;\">\n      <li>重新观看 <strong>边界条件</strong> 章节，练习写出至少3个不同递归函数的终止条件</li>\n      <li>用 <strong>阶乘(n!)</strong> 和 <strong>斐波那契数列</strong> 手动画出调用栈返回顺序图</li>\n      <li>在代码中故意制造栈溢出，观察错误信息，并尝试通过增加边界条件或改用迭代修复</li>\n      <li>完成课后迁移应用题：将“数组求和”用递归实现，并写出每一步的调用栈变化</li>\n    </ol>\n  </div>\n\n  <div style=\"margin-top: 16px; padding: 12px; background: #e9ecef; border-radius: 8px; text-align: center; color: #6c757d; font-size: 14px;\">\n    坚持练习，递归思维会越来越清晰 💪\n  </div>\n</div>",
+    "createdAt": "2026-04-30T09:20:40.287Z",
+    "score": 0,
+    "level": "需要补救",
+    "wrongConcepts": [
+      "递归代码边界条件",
+      "问题规模缩小与迁移应用",
+      "调用栈返回顺序",
+      "栈溢出调试",
+      "课后反思与调试表达"
+    ]
+  },
+  {
+    "id": "mol8ni3e",
+    "name": "小林",
+    "className": "计科 2301",
+    "answers": {
+      "r1": "B",
+      "r2": "B",
+      "r3": "B",
+      "r4": "B",
+      "r5": "111"
+    },
+    "studentFeedback": "<div style=\"font-family: 'Segoe UI', Roboto, sans-serif; max-width: 680px; margin: 0 auto; background: #f9fafc; border-radius: 20px; padding: 28px 24px; box-shadow: 0 8px 20px rgba(0,0,0,0.06);\">\n  <div style=\"display: flex; align-items: center; gap: 12px; margin-bottom: 20px;\">\n    <div style=\"background: #e74c3c; width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; font-weight: bold;\">⚠️</div>\n    <div>\n      <div style=\"font-size: 20px; font-weight: 700; color: #1e293b;\">巩固度评估</div>\n      <div style=\"font-size: 14px; color: #e74c3c; background: #ffe8e8; display: inline-block; padding: 2px 14px; border-radius: 30px; margin-top: 4px;\">需要补救</div>\n    </div>\n  </div>\n\n  <div style=\"background: white; border-radius: 16px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);\">\n    <div style=\"font-size: 15px; font-weight: 600; color: #334155; margin-bottom: 12px;\">📌 待巩固点（共5项）</div>\n    <ul style=\"list-style: none; padding: 0; margin: 0;\">\n      <li style=\"padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 8px;\">\n        <span style=\"color: #e74c3c; font-size: 18px;\">·</span> 递归代码边界条件\n      </li>\n      <li style=\"padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 8px;\">\n        <span style=\"color: #e74c3c; font-size: 18px;\">·</span> 问题规模缩小与迁移应用\n      </li>\n      <li style=\"padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 8px;\">\n        <span style=\"color: #e74c3c; font-size: 18px;\">·</span> 调用栈返回顺序\n      </li>\n      <li style=\"padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 8px;\">\n        <span style=\"color: #e74c3c; font-size: 18px;\">·</span> 栈溢出调试\n      </li>\n      <li style=\"padding: 8px 0; display: flex; align-items: center; gap: 8px;\">\n        <span style=\"color: #e74c3c; font-size: 18px;\">·</span> 课后反思与调试表达\n      </li>\n    </ul>\n  </div>\n\n  <div style=\"background: white; border-radius: 16px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);\">\n    <div style=\"font-size: 15px; font-weight: 600; color: #334155; margin-bottom: 12px;\">🎯 下一步复习任务</div>\n    <div style=\"background: #f0f4ff; border-left: 4px solid #3b82f6; padding: 14px 16px; border-radius: 10px; font-size: 14px; color: #1e293b; line-height: 1.6;\">\n      <p style=\"margin: 0 0 6px 0;\"><strong>1. 边界条件专项</strong> — 重看递归模板，练习写“if (终止条件) return 基础值”的固定写法。</p>\n      <p style=\"margin: 0 0 6px 0;\"><strong>2. 调用栈模拟</strong> — 用纸笔或调试工具，手动走一遍斐波那契递归的返回顺序。</p>\n      <p style=\"margin: 0 0 6px 0;\"><strong>3. 栈溢出调试</strong> — 故意制造无限递归，观察浏览器报错，并练习添加计数器限制深度。</p>\n      <p style=\"margin: 0;\"><strong>4. 迁移应用</strong> — 尝试用递归解决“数组求和”或“反转字符串”，并写出边界条件。</p>\n    </div>\n    <div style=\"margin-top: 14px; font-size: 13px; color: #64748b; background: #f8fafc; padding: 10px 14px; border-radius: 8px;\">\n      💡 建议：先修复边界条件，再理解返回顺序，最后练习调试。每项完成后可重新测试。\n    </div>\n  </div>\n</div>",
+    "createdAt": "2026-04-30T08:45:09.338Z",
+    "score": 0,
+    "level": "需要补救",
+    "wrongConcepts": [
+      "递归代码边界条件",
+      "问题规模缩小与迁移应用",
+      "调用栈返回顺序",
+      "栈溢出调试",
+      "课后反思与调试表达"
+    ]
+  },
+  {
+    "id": "mol7a4sy",
+    "name": "11",
+    "className": "11",
+    "answers": {
+      "r1": "A",
+      "r2": "B",
+      "r3": "B",
+      "r4": "A",
+      "r5": "1"
+    },
+    "studentFeedback": "\n    <div class=\"feedback-content\">\n      <p><strong>需要补救</strong>：你本次课后复习巩固度为 36%。</p>\n      <ul>\n        <li>复习状态：已经完成从概念回忆到代码判断的基础闭环。</li>\n        <li>待巩固点：问题规模缩小与迁移应用、调用栈返回顺序、课后反思与调试表达。</li>\n        <li>下一步复习：先补边界条件与规模缩小，再用一段 5 行以内的递归求和代码逐行标注执行过程。</li>\n      </ul>\n    </div>\n  ",
+    "createdAt": "2026-04-30T08:06:45.970Z",
+    "score": 36,
+    "level": "需要补救",
+    "wrongConcepts": [
+      "问题规模缩小与迁移应用",
+      "调用栈返回顺序",
+      "课后反思与调试表达"
+    ]
+  },
+  {
+    "id": "mol52ngw",
+    "name": "1",
+    "className": "1",
+    "answers": {
+      "r1": "B",
+      "r2": "B",
+      "r3": "C",
+      "r4": "C",
+      "r5": "1"
+    },
+    "studentFeedback": "\n    <div class=\"feedback-content\">\n      <p><strong>需要补救</strong>：你本次课后复习巩固度为 0%。</p>\n      <ul>\n        <li>复习状态：已经完成从概念回忆到代码判断的基础闭环。</li>\n        <li>待巩固点：递归代码边界条件、问题规模缩小与迁移应用、调用栈返回顺序、栈溢出调试、课后反思与调试表达。</li>\n        <li>下一步复习：先补边界条件与规模缩小，再用一段 5 行以内的递归求和代码逐行标注执行过程。</li>\n      </ul>\n    </div>\n  ",
+    "createdAt": "2026-04-30T07:04:57.680Z",
+    "score": 0,
+    "level": "需要补救",
+    "wrongConcepts": [
+      "递归代码边界条件",
+      "问题规模缩小与迁移应用",
+      "调用栈返回顺序",
+      "栈溢出调试",
+      "课后反思与调试表达"
+    ]
+  }
+]

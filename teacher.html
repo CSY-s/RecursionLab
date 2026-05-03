@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜教师端</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-allow-role="teacher">
+      <div class="story-backdrop" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <section class="teacher-shell">
+        <header class="teacher-header">
+          <div class="brand">
+            <span class="brand-mark">师</span>
+            <div>
+              <h1>教师端学情看板</h1>
+              <p>查看《递归之镜》课前预习数据，确定课中导入与分层任务。</p>
+            </div>
+          </div>
+          <nav class="tabs global-tabs">
+            <a class="tab-button" href="./index.html">首页</a>
+            <a class="tab-button" href="./process-teacher.html">教师全过程</a>
+            <a class="tab-button active" href="./teacher.html">课前教师</a>
+            <a class="tab-button" href="./class-teacher.html">课中教师</a>
+            <a class="tab-button" href="./review-teacher.html">课后教师</a>
+          </nav>
+        </header>
+
+        <section class="teacher-grid">
+          <article class="metric-card">
+            <span>提交人数</span>
+            <strong id="totalCount">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>平均掌握度</span>
+            <strong id="averageScore">--</strong>
+          </article>
+          <article class="metric-card">
+            <span>主要薄弱点</span>
+            <strong id="topWeakPoint">待生成</strong>
+          </article>
+          <article class="metric-card">
+            <span>建议导入时长</span>
+            <strong id="introTime">--</strong>
+          </article>
+        </section>
+
+        <section class="teacher-content">
+          <article class="teacher-report">
+            <div class="report-title">
+              <h2>AI 课前反馈</h2>
+              <button class="ghost-button" id="refreshBtn">刷新数据</button>
+            </div>
+            <div id="teacherFeedback" class="empty-state">等待学生提交预习检测。</div>
+          </article>
+
+          <article class="teacher-report">
+            <h2>学生提交记录</h2>
+            <div class="student-table-wrap">
+              <table class="student-table">
+                <thead>
+                  <tr>
+                    <th>姓名</th>
+                    <th>班级</th>
+                    <th>掌握度</th>
+                    <th>层级</th>
+                    <th>薄弱点</th>
+                    <th>提交时间</th>
+                  </tr>
+                </thead>
+                <tbody id="submissionRows">
+                  <tr>
+                    <td colspan="6">暂无数据</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="./auth.js"></script>
+    <script src="./teacher.js"></script>
+    <script src="./ai-widget.js"></script>
+  </body>
+</html>

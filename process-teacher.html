@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>递归之镜全过程教师端</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-allow-role="teacher">
+      <div class="story-backdrop" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="journey-shell">
+        <header class="teacher-header">
+          <div class="brand">
+            <span class="brand-mark">导</span>
+            <div>
+              <h1>全过程教师端</h1>
+              <p>把课前学情、课中突破、课后巩固组织成完整教学闭环。</p>
+            </div>
+          </div>
+          <nav class="tabs global-tabs">
+            <a class="tab-button" href="./index.html">首页</a>
+            <a class="tab-button active" href="./process-teacher.html">教师全过程</a>
+            <a class="tab-button" href="./teacher.html">课前教师</a>
+            <a class="tab-button" href="./class-teacher.html">课中教师</a>
+            <a class="tab-button" href="./review-teacher.html">课后教师</a>
+          </nav>
+        </header>
+
+        <section class="teacher-grid review-metrics">
+          <article class="metric-card">
+            <span>课前提交人数</span>
+            <strong id="preTotal">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>课前平均掌握度</span>
+            <strong id="preAverage">--</strong>
+          </article>
+          <article class="metric-card">
+            <span>课后提交人数</span>
+            <strong id="reviewTotal">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>课后平均巩固度</span>
+            <strong id="reviewAverage">--</strong>
+          </article>
+        </section>
+
+        <section class="learning-summary teacher-summary">
+          <article>
+            <span>教学闭环</span>
+            <strong>诊断学情、突破难点、精准巩固</strong>
+            <p>课前数据决定课中重点，课后数据决定分层辅导。</p>
+          </article>
+          <article>
+            <span>AI 角色</span>
+            <strong>统计、建议、生成任务</strong>
+            <p>教师聚焦重难点点拨与课堂组织，AI 承担辅助分析。</p>
+          </article>
+        </section>
+
+        <section class="teacher-content">
+          <article class="teacher-report">
+            <div class="report-title">
+              <h2>三段式教学流程</h2>
+              <button class="ghost-button" id="refreshBtn">刷新学情</button>
+            </div>
+            <div class="flow-timeline">
+              <div>
+                <span>01</span>
+                <strong>课前预习</strong>
+                <p id="preAdvice">收集递归三要素、边界条件、汉诺塔拆解的预习薄弱点。</p>
+              </div>
+              <div>
+                <span>02</span>
+                <strong>课中传授</strong>
+                <p>按“视觉隐喻引入 - 阶乘递归精讲 - 汉诺塔深度解析 - 总结升华”组织课堂。</p>
+              </div>
+              <div>
+                <span>03</span>
+                <strong>课后巩固</strong>
+                <p id="reviewAdvice">依据复习评测报告推送分层练习，开展二次辅导。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="teacher-report">
+            <h2>课中重难点突破脚本</h2>
+            <div class="teaching-script">
+              <section>
+                <h3>视觉隐喻引入</h3>
+                <p>用镜子嵌套引出“相同结构在更小规模中重复出现”，追问“为什么需要停止”。</p>
+              </section>
+              <section>
+                <h3>阶乘递归精讲</h3>
+                <p>同步展示代码、参数 n、调用栈压入弹出和返回值流向，重点放慢“归”的过程。</p>
+              </section>
+              <section>
+                <h3>汉诺塔深度解析</h3>
+                <p>引导学生把 n 个盘子的任务拆成两个 n-1 子问题，建立树形递归的拆解意识。</p>
+              </section>
+              <section>
+                <h3>总结与思政升华</h3>
+                <p>将化繁为简、脚踏实地、层层递进与严谨编程习惯自然结合。</p>
+              </section>
+            </div>
+          </article>
+
+          <article class="teacher-report">
+            <h2>AI 综合建议</h2>
+            <div id="combinedAdvice" class="empty-state">刷新后根据课前与课后数据生成建议。</div>
+          </article>
+
+          <article class="teacher-report">
+            <h2>AI 教学决策卡</h2>
+            <div class="decision-grid" id="decisionGrid">
+              <div>
+                <strong>导入建议</strong>
+                <p>等待学情数据刷新。</p>
+              </div>
+              <div>
+                <strong>课中活动</strong>
+                <p>等待学情数据刷新。</p>
+              </div>
+              <div>
+                <strong>分层任务</strong>
+                <p>等待学情数据刷新。</p>
+              </div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="./auth.js"></script>
+    <script src="./process-teacher.js"></script>
+    <script src="./ai-widget.js"></script>
+  </body>
+</html>
